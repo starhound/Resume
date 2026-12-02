@@ -10,11 +10,11 @@ export default function Home() {
     <main id="page-wrap">
       <ContactCard />
       <p className="professional-summary">
-        Senior software engineer developing applied artificial intelligence (AI),
-        backend services, and full-stack document platforms with C#, .NET, Java,
-        Python, and TypeScript. Experience includes large language model (LLM)
-        integrations, retrieval-augmented generation (RAG), cloud systems, and
-        technical leadership for an international volunteer team.
+        Senior backend and full-stack engineer building multi-tenant document
+        platforms and cloud services with C#/.NET, Java, and TypeScript. Experienced
+        in document authoring systems, SQL Server and Entity Framework architecture,
+        Azure modernization, and distributed services, with additional work in
+        applied AI integrations and technical leadership.
       </p>
       <WorkExperience />
       <section className="resume-section skills-section" aria-labelledby="skills-heading">

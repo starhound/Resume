@@ -8,12 +8,12 @@ const positions = [
     location: "Beloit, WI (Remote)",
     dates: "Apr 2025 - Present",
     responsibilities: [
+      "Lead full-stack development of document authoring and distribution software using .NET (C#), Java, TypeScript, Spring, and Hibernate.",
+      "Mentor engineers on containerized development and production workflows; translate architectural and performance findings into recommendations for stakeholders.",
       "Develop large language model (LLM) integrations and natural language processing (NLP) pipelines for large text datasets using AWS Bedrock and Spring AI.",
       "Design Python microservices using Model Context Protocol (MCP), LangChain, and FastAPI/FastMCP to unify data access and operations across the product suite.",
       "Build autonomous agents using retrieval-augmented generation (RAG) and orchestration patterns to support complex business workflows.",
       "Architect hybrid document search with Amazon OpenSearch, vector embeddings, and keyword retrieval.",
-      "Lead full-stack development of document authoring and distribution software using .NET (C#), Java, TypeScript, Spring, and Hibernate.",
-      "Mentor engineers on containerized development and production workflows; translate architectural and performance findings into recommendations for stakeholders.",
     ],
   },
   {
@@ -23,10 +23,10 @@ const positions = [
     dates: "May 2022 - Apr 2025",
     previous: true,
     responsibilities: [
-      "Contributed to full-stack document authoring and distribution products using TypeScript, .NET 6, and Azure DevOps.",
-      "Developed and integrated WYSIWYG XML editors for document authoring.",
       "Designed multi-tenant Entity Framework architectures and code-first migrations for SQL Server.",
       "Architected Azure solutions to modernize legacy software using Functions, Service Bus, and App Services; guided containerization of legacy projects.",
+      "Contributed to full-stack document authoring and distribution products using TypeScript, .NET 6, and Azure DevOps.",
+      "Developed and integrated WYSIWYG XML editors for document authoring.",
     ],
   },
   {

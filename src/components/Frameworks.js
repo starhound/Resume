@@ -2,8 +2,8 @@ export default function Frameworks() {
   return (
     <>
       <div className="skill-group">
-        <h3>Application &amp; AI</h3>
-        <p>.NET (Core, Framework, Standard), ASP.NET, Entity Framework, Spring Boot, Spring AI, Hibernate, React, React Native, FastAPI/FastMCP, LangChain, AWS Bedrock, MCP, RAG, RESTful APIs.</p>
+        <h3>Backend &amp; Application</h3>
+        <p>.NET (Core, Framework, Standard), ASP.NET, Entity Framework, Spring Boot, Hibernate, React, React Native, RESTful APIs, Spring AI, FastAPI/FastMCP, LangChain, AWS Bedrock, MCP, RAG.</p>
         <p className="additional-skills no-print">Additional experience: Django, Flask, Material UI, Microsoft Agent Framework, Tailwind CSS, WebSockets, xUnit, SSO (CAS, SAML, OAuth2, B2B/B2C).</p>
       </div>
       <div className="skill-group">
