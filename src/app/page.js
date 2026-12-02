@@ -10,11 +10,11 @@ export default function Home() {
     <main id="page-wrap">
       <ContactCard />
       <p className="professional-summary">
-        Senior software engineer developing applied artificial intelligence (AI),
-        backend services, and full-stack document platforms with C#, .NET, Java,
-        Python, and TypeScript. Experience includes large language model (LLM)
-        integrations, retrieval-augmented generation (RAG), cloud systems, and
-        technical leadership for an international volunteer team.
+        Senior software engineer focused on applied AI systems, including large
+        language model integrations, retrieval-augmented generation (RAG), and
+        hybrid document search. Builds Python and Java services with AWS Bedrock,
+        Spring AI, Model Context Protocol (MCP), and Amazon OpenSearch, alongside
+        full-stack document platforms and cloud services.
       </p>
       <WorkExperience />
       <section className="resume-section skills-section" aria-labelledby="skills-heading">

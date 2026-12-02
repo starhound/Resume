@@ -9,9 +9,9 @@ const positions = [
     dates: "Apr 2025 - Present",
     responsibilities: [
       "Develop large language model (LLM) integrations and natural language processing (NLP) pipelines for large text datasets using AWS Bedrock and Spring AI.",
-      "Design Python microservices using Model Context Protocol (MCP), LangChain, and FastAPI/FastMCP to unify data access and operations across the product suite.",
-      "Build autonomous agents using retrieval-augmented generation (RAG) and orchestration patterns to support complex business workflows.",
       "Architect hybrid document search with Amazon OpenSearch, vector embeddings, and keyword retrieval.",
+      "Build autonomous agents using retrieval-augmented generation (RAG) and orchestration patterns to support complex business workflows.",
+      "Design Python microservices using Model Context Protocol (MCP), LangChain, and FastAPI/FastMCP to unify data access and operations across the product suite.",
       "Lead full-stack development of document authoring and distribution software using .NET (C#), Java, TypeScript, Spring, and Hibernate.",
       "Mentor engineers on containerized development and production workflows; translate architectural and performance findings into recommendations for stakeholders.",
     ],
