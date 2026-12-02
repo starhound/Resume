@@ -1,8 +1,8 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Wesley Reid | Senior Software Engineer",
-  description: "Wesley Reid's resume: senior software engineering, AI integrations, full-stack development, and cloud systems.",
+  title: "Wesley Reid | Platform Engineering",
+  description: "Wesley Reid's resume: Kubernetes, Helm, Docker, CI/CD, observability, and cloud infrastructure.",
 };
 
 export default function RootLayout({ children }) {

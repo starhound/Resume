@@ -8,12 +8,12 @@ const positions = [
     location: "Beloit, WI (Remote)",
     dates: "Apr 2025 - Present",
     responsibilities: [
+      "Mentor engineers on containerized development and production workflows; translate architectural and performance findings into recommendations for stakeholders.",
+      "Lead full-stack development of document authoring and distribution software using .NET (C#), Java, TypeScript, Spring, and Hibernate.",
+      "Architect hybrid document search with Amazon OpenSearch, vector embeddings, and keyword retrieval.",
       "Develop large language model (LLM) integrations and natural language processing (NLP) pipelines for large text datasets using AWS Bedrock and Spring AI.",
       "Design Python microservices using Model Context Protocol (MCP), LangChain, and FastAPI/FastMCP to unify data access and operations across the product suite.",
       "Build autonomous agents using retrieval-augmented generation (RAG) and orchestration patterns to support complex business workflows.",
-      "Architect hybrid document search with Amazon OpenSearch, vector embeddings, and keyword retrieval.",
-      "Lead full-stack development of document authoring and distribution software using .NET (C#), Java, TypeScript, Spring, and Hibernate.",
-      "Mentor engineers on containerized development and production workflows; translate architectural and performance findings into recommendations for stakeholders.",
     ],
   },
   {
@@ -23,10 +23,10 @@ const positions = [
     dates: "May 2022 - Apr 2025",
     previous: true,
     responsibilities: [
-      "Contributed to full-stack document authoring and distribution products using TypeScript, .NET 6, and Azure DevOps.",
-      "Developed and integrated WYSIWYG XML editors for document authoring.",
-      "Designed multi-tenant Entity Framework architectures and code-first migrations for SQL Server.",
       "Architected Azure solutions to modernize legacy software using Functions, Service Bus, and App Services; guided containerization of legacy projects.",
+      "Contributed to full-stack document authoring and distribution products using TypeScript, .NET 6, and Azure DevOps.",
+      "Designed multi-tenant Entity Framework architectures and code-first migrations for SQL Server.",
+      "Developed and integrated WYSIWYG XML editors for document authoring.",
     ],
   },
   {
@@ -37,9 +37,9 @@ const positions = [
     dates: "Dec 2018 - Present",
     responsibilities: [
       "Own and lead development of Lost Souls MUD, a game in continuous operation for over 35 years; maintain its LPC, C, and Python codebases.",
-      "Direct and train a volunteer development team of over 20 international software professionals; establish documentation, version control, and error-tracking practices.",
       "Build Docker-based development and production environments, continuous integration and deployment (CI/CD) pipelines, Azure-hosted services, and third-party API integrations.",
       "Architect and operate a multi-node Kubernetes platform for APIs, telemetry, analytics, and web apps, including Helm charts, RBAC, observability, scaling, and deployment.",
+      "Direct and train a volunteer development team of over 20 international software professionals; establish documentation, version control, and error-tracking practices.",
     ],
   },
   {
